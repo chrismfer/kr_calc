@@ -1,0 +1,8 @@
+{
+  "name": "ResultePro",
+  "short_name": "ResultePro",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0F1A",
+  "theme_color": "#06b6d4"
+}
